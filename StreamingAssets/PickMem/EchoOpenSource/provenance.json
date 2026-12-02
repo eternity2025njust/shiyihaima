@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/crisprVerse/crisprScore",
+  "commit": null,
+  "files": [
+    {
+      "name": "getCrispraterScores.R",
+      "url": "https://raw.githubusercontent.com/crisprVerse/crisprScore/devel/R/getCrispraterScores.R",
+      "sha256": "82cf531f2deade8f7b3a106c4d85ca857fc9546e12b1b17fb07da48dbd5aa3f8"
+    },
+    {
+      "name": "crisprScore-LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/crisprVerse/crisprScore/devel/LICENSE",
+      "sha256": "023d7b6c330e5e1d769d28b329a1b4efcac23d36f169394cebc58b60dbd3dc11"
+    }
+  ],
+  "adaptation": "Single-sequence C# port of CRISPRater. Published coefficients and 4..14 GC feature divided by 10 are retained. No HDR or clinical predictions."
+}

@@ -1,0 +1,127 @@
+{
+  "version": "2ca05a403f232b06",
+  "loader": "Build/7ac06b946a3155aa7bf9-pickmem-engine-build.loader.js",
+  "engine": {
+    "dataUrl": {
+      "parts": [
+        "Build/55349856c10816dc6f51.unitydata",
+        "Build/cc6dfd45c4a6d69fd9ec.unitydata",
+        "Build/fe460bf274cae1671867.unitydata",
+        "Build/5ac96fecbf0e206f5dc9.unitydata",
+        "Build/abf2ba238c87a9a0a5ea.unitydata",
+        "Build/bb65f30decc5b317dd63.unitydata",
+        "Build/000fb18ea55819667b8e.unitydata",
+        "Build/f72d49ad693949746f92.unitydata",
+        "Build/9fc4148ac0b4047fecf3.unitydata",
+        "Build/926391829ecf5b734dc9.unitydata",
+        "Build/ad82e1a54dc5e02bee62.unitydata",
+        "Build/5adc872a06b264db43e3.unitydata",
+        "Build/5fe918ff716e9c3ce31a.unitydata",
+        "Build/7f17604f8b25975267c6.unitydata",
+        "Build/ff0c880ff245d62a9ac9.unitydata",
+        "Build/b85326c876b8afdb1640.unitydata"
+      ],
+      "type": "application/octet-stream"
+    },
+    "frameworkUrl": "Build/8bb03d3770cecad495dd-pickmem-engine-build.framework.js.unityweb",
+    "codeUrl": "Build/c0c97743887169f01de1-pickmem-engine-build.wasm.unityweb"
+  },
+  "files": [
+    {
+      "path": "Build/7ac06b946a3155aa7bf9-pickmem-engine-build.loader.js",
+      "bytes": 44780
+    },
+    {
+      "path": "Build/55349856c10816dc6f51.unitydata",
+      "bytes": 8388608
+    },
+    {
+      "path": "Build/cc6dfd45c4a6d69fd9ec.unitydata",
+      "bytes": 8388608
+    },
+    {
+      "path": "Build/fe460bf274cae1671867.unitydata",
+      "bytes": 8388608
+    },
+    {
+      "path": "Build/5ac96fecbf0e206f5dc9.unitydata",
+      "bytes": 8388608
+    },
+    {
+      "path": "Build/abf2ba238c87a9a0a5ea.unitydata",
+      "bytes": 8388608
+    },
+    {
+      "path": "Build/bb65f30decc5b317dd63.unitydata",
+      "bytes": 8388608
+    },
+    {
+      "path": "Build/000fb18ea55819667b8e.unitydata",
+      "bytes": 8388608
+    },
+    {
+      "path": "Build/f72d49ad693949746f92.unitydata",
+      "bytes": 8388608
+    },
+    {
+      "path": "Build/9fc4148ac0b4047fecf3.unitydata",
+      "bytes": 8388608
+    },
+    {
+      "path": "Build/926391829ecf5b734dc9.unitydata",
+      "bytes": 8388608
+    },
+    {
+      "path": "Build/ad82e1a54dc5e02bee62.unitydata",
+      "bytes": 8388608
+    },
+    {
+      "path": "Build/5adc872a06b264db43e3.unitydata",
+      "bytes": 8388608
+    },
+    {
+      "path": "Build/5fe918ff716e9c3ce31a.unitydata",
+      "bytes": 8388608
+    },
+    {
+      "path": "Build/7f17604f8b25975267c6.unitydata",
+      "bytes": 8388608
+    },
+    {
+      "path": "Build/ff0c880ff245d62a9ac9.unitydata",
+      "bytes": 8388608
+    },
+    {
+      "path": "Build/b85326c876b8afdb1640.unitydata",
+      "bytes": 1731316
+    },
+    {
+      "path": "Build/8bb03d3770cecad495dd-pickmem-engine-build.framework.js.unityweb",
+      "bytes": 101867
+    },
+    {
+      "path": "Build/c0c97743887169f01de1-pickmem-engine-build.wasm.unityweb",
+      "bytes": 7323350
+    },
+    {
+      "path": "StreamingAssets/PickMem/AlzheimerIntro.mp4",
+      "bytes": 20283833
+    },
+    {
+      "path": "StreamingAssets/PickMem/AlzheimerIntroPoster.png",
+      "bytes": 282708
+    },
+    {
+      "path": "StreamingAssets/PickMem/EchoOpenSource/crisprScore-LICENSE.txt",
+      "bytes": 1059
+    },
+    {
+      "path": "StreamingAssets/PickMem/EchoOpenSource/getCrispraterScores.R",
+      "bytes": 3169
+    },
+    {
+      "path": "StreamingAssets/PickMem/EchoOpenSource/provenance.json",
+      "bytes": 725
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#071522">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="拾忆海马体协议是一部可横屏触玩的三维叙事游戏。">
+  <title>拾忆海马体协议</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="icon" href="icon-192.png">
+  <link rel="stylesheet" href="app.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main id="app">
+    <section class="launch" id="launch" aria-labelledby="game-title">
+      <div class="launch-content">
+        <img class="title-art" src="title.png" width="1190" height="242" alt="拾忆海马体协议" id="game-title">
+        <p class="intro">从病房出发，沿着神经信号寻找散落的记忆。</p>
+        <div class="actions">
+          <button id="play" type="button" class="primary">开始游戏</button>
+          <button id="install" type="button" aria-expanded="false">安装到手机</button>
+          <button id="offline" type="button" hidden>下载离线资源</button>
+        </div>
+        <p id="offline-status" role="status" hidden></p>
+        <div class="install-info" id="install-info" hidden></div>
+        <p class="controls" id="controls">手机横屏游玩。左侧摇杆移动，拖动转向，轻触或拖拽与物件交互。</p>
+      </div>
+    </section>
+    <section id="game" class="game" aria-label="游戏画面" hidden>
+      <canvas id="game-canvas" tabindex="-1"></canvas>
+      <div id="loading" class="game-layer loading">
+        <progress id="progress" max="1" value="0" aria-label="游戏载入进度"></progress>
+        <p id="load-status" role="status">正在载入游戏…</p>
+        <button id="retry" type="button" hidden>重新加载</button>
+      </div>
+    </section>
+    <div id="rotate" class="game-layer rotate" hidden>
+      <img src="icon-192.png" width="56" height="56" alt="">
+      <p>请将手机转为横屏</p>
+    </div>
+    <dialog id="text-dialog" class="text-dialog" aria-labelledby="text-label">
+      <form id="text-form">
+        <label id="text-label" for="game-input">输入文字</label>
+        <textarea id="game-input" rows="2"></textarea>
+        <div class="actions">
+          <button id="cancel-text" type="button">取消</button>
+          <button type="submit" class="primary">确认</button>
+        </div>
+      </form>
+    </dialog>
+  </main>
+</body>
+</html>
